@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+ios/Pods/
+android/.gradle/
+android/app/debug/
+*.keystore
+google-services.json
+GoogleService-Info.plist
